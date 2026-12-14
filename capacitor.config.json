@@ -1,0 +1,6 @@
+{
+  "appId": "com.daymate.offline",
+  "appName": "DayMate",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}

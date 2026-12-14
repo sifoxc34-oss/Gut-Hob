@@ -1,0 +1,6 @@
+{
+  "name": "رفيق اليوم — DayMate",
+  "description": "مساعد شخصي خفيف يعمل 100% دون إنترنت وبدون تسجيل دخول، مع منظم يومي مرن ومفكرة تعلم وشخصية أنمي عائمة وحزم شخصيات مستقلة وكود أندرويد كامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
